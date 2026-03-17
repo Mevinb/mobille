@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Keep legacy reference pointing to our AppTheme -->
+    <style name="Theme.Assignmentv1" parent="AppTheme" />
+</resources>

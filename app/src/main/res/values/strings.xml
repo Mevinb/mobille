@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Campus Navigator</string>
+    <string name="university_name">Your University Name</string>
+    <string name="app_version">1.0.0</string>
+    <string name="welcome_message">Welcome to Campus!</string>
+    <string name="first_visit_greeting">Hello, First-Year! Let us show you around.</string>
+
+    <!-- Location Names -->
+    <string name="location_library">Library</string>
+    <string name="location_canteen">Canteen</string>
+    <string name="location_computer_lab">Computer Lab</string>
+    <string name="location_admin_block">Admin Block</string>
+    <string name="location_sports_ground">Sports Ground</string>
+    <string name="location_health_centre">Health Centre</string>
+
+    <!-- Short Descriptions -->
+    <string name="desc_short_library">Books, journals and quiet study spaces.</string>
+    <string name="desc_short_canteen">Hot meals, snacks and beverages daily.</string>
+    <string name="desc_short_computer_lab">High-speed PCs with internet access.</string>
+    <string name="desc_short_admin_block">Admissions, fees and student services.</string>
+    <string name="desc_short_sports_ground">Outdoor fields for cricket, football and athletics.</string>
+    <string name="desc_short_health_centre">On-campus medical care and first aid.</string>
+
+    <!-- Full Descriptions -->
+    <string name="desc_full_library">The campus library houses over 50,000 volumes covering engineering, science, humanities and management. It offers dedicated reading halls, group-study rooms, e-resource terminals, a newspaper section and 24-hour Wi-Fi. Students can borrow up to 5 books at a time and access thousands of online journals through the institutional portal.</string>
+    <string name="desc_full_canteen">The main canteen serves a wide variety of freshly prepared meals throughout the day. Offering both vegetarian and non-vegetarian options, it caters to diverse dietary preferences. The menu rotates weekly and includes regional cuisine, continental dishes, beverages and healthy snack bars. Cashless payment via student ID card is supported.</string>
+    <string name="desc_full_computer_lab">Equipped with 120 high-performance desktop computers running Windows 11 and Linux dual-boot, the lab supports courses in programming, data science, networking and multimedia. Licensed software including MATLAB, AutoCAD and the JetBrains suite is available. Lab assistants are on duty during all operating hours to assist students.</string>
+    <string name="desc_full_admin_block">The Admin Block is the administrative nerve centre of the university. It houses the Registrar\'s office, Finance department, Examination cell, Admissions office and the Dean\'s office. Students can apply for certificates, transcripts, fee receipts and scholarships here. An online portal mirrors most services for remote access.</string>
+    <string name="desc_full_sports_ground">The sprawling sports ground features a 400-metre athletics track, a football pitch, two cricket pitches, volleyball and basketball courts. Qualified coaches are available for training sessions. The ground hosts inter-college tournaments throughout the academic year. Equipment can be borrowed from the sports office adjacent to the ground.</string>
+    <string name="desc_full_health_centre">The Health Centre provides primary healthcare services to students and staff. It is staffed by a full-time doctor and two nurses. Services include general consultations, first-aid, pharmacy, health screenings and counselling referrals. An ambulance is on standby for emergencies. All treatments for registered students are subsidised.</string>
+
+    <!-- Operational Hours -->
+    <string name="hours_library">Mon-Fri: 8:00 AM - 9:00 PM | Sat: 9:00 AM - 5:00 PM | Sun: Closed</string>
+    <string name="hours_canteen">Mon-Sat: 7:30 AM - 9:00 PM | Sun: 8:00 AM - 4:00 PM</string>
+    <string name="hours_computer_lab">Mon-Fri: 8:00 AM - 8:00 PM | Sat: 9:00 AM - 3:00 PM | Sun: Closed</string>
+    <string name="hours_admin_block">Mon-Fri: 9:00 AM - 5:00 PM | Sat: 9:00 AM - 1:00 PM | Sun: Closed</string>
+    <string name="hours_sports_ground">Mon-Sat: 6:00 AM - 8:00 PM | Sun: 7:00 AM - 6:00 PM</string>
+    <string name="hours_health_centre">Mon-Sat: 8:00 AM - 6:00 PM | Emergency: 24 hours | Sun: 10:00 AM - 2:00 PM</string>
+
+    <!-- UI Labels -->
+    <string name="label_operational_hours">Operational Hours:</string>
+    <string name="label_back">Back</string>
+    <string name="label_navigate">Navigate to campus</string>
+    <string name="label_no_map_app">No map application found.</string>
+</resources>
